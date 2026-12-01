@@ -44,7 +44,7 @@ ${\space}$
         </tr>
         <tr>
           <td align="center">
-            <a href="https://guns.lol/suangel">
+            <a href="https://guns.lol/rottique">
               <img src="https://github.com/user-attachments/assets/881851ba-8ac6-4882-9ea0-3d8922ded915" width="200" alt="rose" />
             </a>
           </td>
