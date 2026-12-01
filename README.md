@@ -1,7 +1,7 @@
 <div align="center">
 
 
-<img width="847" height="295" alt="image-removebg-preview (3)" src="https://github.com/user-attachments/assets/5d0c0500-82c4-4cce-904d-88fadd22b43f" />
+<img width="847" height="195" alt="image-removebg-preview (3)" src="https://github.com/user-attachments/assets/5d0c0500-82c4-4cce-904d-88fadd22b43f" />
 
 ${\space}$
 
