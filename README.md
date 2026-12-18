@@ -11,7 +11,7 @@ ${\space}$
   <tr>
     <td align="center" colspan="3">
    ${\color{#bfb29f} ᨳ}$ ${\color{#85674f} (//}$ ${\color{#461e1e} ✚ \space}$ ${\color{#85674f} . \space \space <)}$ ${\color{#bfb29f} \space \space ⋮ \space}$    
-      <img src="https://komarev.com/ghpvc/?username=chasingwhitexrabbits&label=✃&color=461e1e&style=flat" alt="profile views" />
+      <img src="https://komarev.com/ghpvc/?username=rottique&label=✃&color=461e1e&style=flat" alt="profile views" />
     </td>
   </tr>
   <tr>
